@@ -1,0 +1,493 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Portfólio completo da 2Rdev — 11 projetos com thumbnails reais (img/portfolio/*.webp).
+ */
+
+return [
+    [
+        'id' => 'gprod',
+        'index_num' => '01',
+        'name' => 'gProd',
+        'domain' => 'gprod.com.br',
+        'url' => 'https://gprod.com.br',
+        'thumb' => 'img/portfolio/gprod.webp',
+        'category' => 'saas',
+        'schema_type' => 'SoftwareApplication',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'HTMX', 'JavaScript', 'CSS3'],
+        'badge' => [
+            'pt' => 'MES / ERP & PCP SaaS',
+            'en' => 'MES / ERP & PCP SaaS',
+            'es' => 'MES / ERP y PCP SaaS',
+        ],
+        'summary' => [
+            'pt' => 'SaaS vertical MES/ERP e PCP para marcenarias e indústrias moveleiras de alto padrão. Bipagem por código de barras no chão de fábrica, integração Promob/XML, estoque com conversão dinâmica e NF-e.',
+            'en' => 'Vertical MES/ERP and PCP SaaS for custom woodworking and furniture plants. Shop-floor barcode scanning, Promob/XML import, dynamic inventory conversion, and NF-e invoicing.',
+            'es' => 'SaaS vertical MES/ERP y PCP para carpinterías e industrias del mueble. Lectura de código de barras en planta, integración Promob/XML, stock dinámico y facturación NF-e.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Arquitetura SaaS orientada a baixa memória PHP e queries MySQL enxutas em VPS.',
+                'Totens de bipagem no chão de fábrica e integração direta de XML do Promob.',
+                'Fatores de conversão dinâmica de estoque, ordens de produção e módulo fiscal NF-e.',
+            ],
+            'en' => [
+                'VPS-friendly SaaS engineered for lean PHP memory and zero N+1 MySQL queries.',
+                'Shop-floor barcode scanning kiosks plus direct Promob/XML manufacturing import.',
+                'Dynamic inventory unit conversions, work orders, and fiscal NF-e module.',
+            ],
+            'es' => [
+                'Arquitectura VPS-friendly con bajo uso de memoria PHP y SQL optimizado.',
+                'Terminales de escaneo en fábrica e importación directa XML desde Promob.',
+                'Conversión dinámica de inventario, órdenes de producción y módulo fiscal NF-e.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'CEO, Founder & Arquiteto Full-Stack',
+            'en' => 'CEO, Founder & Full-Stack Architect',
+            'es' => 'CEO, Fundador y Arquitecto Full-Stack',
+        ],
+    ],
+    [
+        'id' => 'minhasminis',
+        'index_num' => '02',
+        'name' => 'MinhasMinis',
+        'domain' => 'minhasminis.com.br',
+        'url' => 'https://minhasminis.com.br',
+        'thumb' => 'img/portfolio/minhasminis.webp',
+        'category' => 'platform',
+        'schema_type' => 'WebApplication',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'Bootstrap', 'AJAX', 'PDO'],
+        'badge' => [
+            'pt' => 'Plataforma & Comunidade',
+            'en' => 'Platform & Community',
+            'es' => 'Plataforma y Comunidad',
+        ],
+        'summary' => [
+            'pt' => 'Comunidade para colecionadores de Hot Wheels e miniaturas diecast com centenas de usuários diários. Perfis públicos, exportação de catálogo em PDF, feed de atividades, gamificação e ViaCEP/PHPMailer.',
+            'en' => 'Community platform for Hot Wheels and diecast collectors with hundreds of daily active users. Public profiles, PDF catalog export, activity feed, rankings, ViaCEP, and PHPMailer.',
+            'es' => 'Comunidad para coleccionistas de Hot Wheels y miniaturas con cientos de usuarios diarios. Perfiles públicos, catálogo PDF, feed, gamificación, ViaCEP y PHPMailer.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Perfis públicos compartilháveis, controle de acervo, wishlist e rankings.',
+                'Exportação do catálogo pessoal em PDF (grade ou lista) pronta para feiras.',
+                'PHP 8 OOP com PDO, ViaCEP API, PHPMailer e sistema de notificações internas.',
+            ],
+            'en' => [
+                'Shareable public profiles, collection tracking, wishlists, and rankings.',
+                'One-click PDF catalog export (grid or list) ready for collector meets.',
+                'OOP PHP 8 with PDO, ViaCEP API, PHPMailer, and internal broadcast notifications.',
+            ],
+            'es' => [
+                'Perfiles públicos compartibles, control de colección, lista de deseos y rankings.',
+                'Exportación de catálogo en PDF (cuadrícula o lista) lista para ferias.',
+                'PHP 8 POO con PDO, API ViaCEP, PHPMailer y sistema de notificaciones internas.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Idealização, Produto & Full-Stack',
+            'en' => 'Product Founder & Full-Stack Dev',
+            'es' => 'Fundador de Producto y Full-Stack',
+        ],
+    ],
+    [
+        'id' => 'agencianewsvirtual',
+        'index_num' => '03',
+        'name' => 'Agência News Virtual',
+        'domain' => 'agencianewsvirtual.com.br',
+        'url' => 'https://agencianewsvirtual.com.br',
+        'thumb' => 'img/portfolio/agencianewsvirtual.webp',
+        'category' => 'platform',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP', 'MySQL', 'REST API', 'Bootstrap', 'SEO'],
+        'badge' => [
+            'pt' => 'Hub Editorial & PR Digital',
+            'en' => 'Editorial Hub & Digital PR',
+            'es' => 'Hub Editorial y PR Digital',
+        ],
+        'summary' => [
+            'pt' => 'Hub central de assessoria de imprensa digital e distribuição de releases para marcas e autores em uma rede integrada de portais de notícias com alto padrão editorial e SEO.',
+            'en' => 'Central digital PR hub publishing press releases and sponsored stories for brands and authors across an integrated network of SEO-ready news portals.',
+            'es' => 'Hub central de prensa digital que distribuye comunicados y artículos patrocinados para marcas y autores en una red integrada de portales de noticias.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Distribuição sincronizada de comunicados para múltiplos portais da rede.',
+                'Arquitetura orientada a indexação orgânica e Google News/Discover.',
+                'Interface comercial direta focada em conversão de clientes e agências.',
+            ],
+            'en' => [
+                'Synchronized release distribution across multiple network portals.',
+                'Engineered for fast organic indexing and Google News/Discover.',
+                'Clean commercial storefront built for agencies, brands, and authors.',
+            ],
+            'es' => [
+                'Distribución sincronizada de comunicados a toda la red de portales.',
+                'Arquitectura optimizada para indexación orgánica y Google News.',
+                'Interfaz comercial orientada a conversión para marcas y agencias.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Arquitetura de Rede & Backend',
+            'en' => 'Network Architecture & Backend',
+            'es' => 'Arquitectura de Red y Backend',
+        ],
+    ],
+    [
+        'id' => 'pgmcertificadora',
+        'index_num' => '04',
+        'name' => 'PGM Certificadora',
+        'domain' => 'pgmcertificadora.com.br',
+        'url' => 'https://pgmcertificadora.com.br',
+        'thumb' => 'img/portfolio/pgmcertificadora.webp',
+        'category' => 'corporate',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP', 'HTML5', 'CSS3', 'JavaScript', 'SEO Local'],
+        'badge' => [
+            'pt' => 'Site Corporativo & Conversão',
+            'en' => 'Corporate & Conversion',
+            'es' => 'Web Corporativa y Conversión',
+        ],
+        'summary' => [
+            'pt' => 'Portal institucional e comercial para emissão de Certificados Digitais e-CPF e e-CNPJ online e por videoconferência, com foco em credibilidade, velocidade e SEO local no Rio de Janeiro.',
+            'en' => 'Corporate conversion website for e-CPF and e-CNPJ digital certificate issuance online and via video call, focused on trust, speed, and local SEO.',
+            'es' => 'Portal corporativo para emisión de certificados digitales e-CPF y e-CNPJ online y por videoconferencia, enfocado en confianza, velocidad y SEO local.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Páginas otimizadas para busca local de alta intenção comercial.',
+                'Fluxo rápido direto para agendamento e atendimento no WhatsApp.',
+                'Código leve, responsivo e focado em autoridade da marca.',
+            ],
+            'en' => [
+                'High-intent local SEO page architecture.',
+                'Frictionless conversion path directly to WhatsApp scheduling.',
+                'Fast, responsive build designed around instant brand trust.',
+            ],
+            'es' => [
+                'Arquitectura SEO local para búsquedas de alta intención.',
+                'Ruta directa hacia agenda y atención inmediata por WhatsApp.',
+                'Código ligero, responsivo y orientado a credibilidad.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Design, Desenvolvimento & SEO',
+            'en' => 'Design, Development & SEO',
+            'es' => 'Diseño, Desarrollo y SEO',
+        ],
+    ],
+    [
+        'id' => 'thaismvalente',
+        'index_num' => '05',
+        'name' => 'Thais M. Valente',
+        'domain' => 'thaismvalente.com.br',
+        'url' => 'https://thaismvalente.com.br',
+        'thumb' => 'img/portfolio/thaismvalente.webp',
+        'category' => 'corporate',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP', 'HTML5', 'CSS3', 'Bootstrap', 'SEO'],
+        'badge' => [
+            'pt' => 'Site Autoral • Boutique da Agatha',
+            'en' => 'Author Site • Boutique da Agatha',
+            'es' => 'Web Autoral • Boutique da Agatha',
+        ],
+        'summary' => [
+            'pt' => 'Site oficial da escritora Thais M. Valente destacando a obra "Boutique da Agatha: Crônicas de uma guardiã do tempo por acidente", artigos publicados e identidade editorial.',
+            'en' => 'Official author website for Thais M. Valente showcasing "Boutique da Agatha: Crônicas de uma guardiã do tempo por acidente", press articles, and editorial identity.',
+            'es' => 'Sitio oficial de la escritora Thais M. Valente destacando la obra "Boutique da Agatha", artículos en prensa e identidad editorial.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Vitrine literária criada para valorizar a obra e a presença da autora.',
+                'Layout responsivo focado em leitura agradável no desktop e celular.',
+                'Integração estratégica com matérias publicadas na rede de portais.',
+            ],
+            'en' => [
+                'Literary showcase tailored to elevate the book and author brand.',
+                'Responsive layout crafted for smooth reading on any screen.',
+                'Connected to press coverage across the digital portal network.',
+            ],
+            'es' => [
+                'Escaparate literario diseñado para realzar el libro y la marca autoral.',
+                'Diseño responsivo pensado para lectura cómoda en móvil y escritorio.',
+                'Integrado con publicaciones de prensa en la red de portales.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Front-end, Identidade & SEO',
+            'en' => 'Front-end, Identity & SEO',
+            'es' => 'Front-end, Identidad y SEO',
+        ],
+    ],
+    [
+        'id' => 'jornalopaulistao',
+        'index_num' => '06',
+        'name' => 'Jornal O Paulistão',
+        'domain' => 'jornalopaulistao.com.br',
+        'url' => 'https://jornalopaulistao.com.br',
+        'thumb' => 'img/portfolio/jornalopaulistao.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'Bootstrap 5', 'TinyMCE', 'Swiper.js'],
+        'badge' => [
+            'pt' => 'Portal • São Paulo',
+            'en' => 'News Portal • São Paulo',
+            'es' => 'Portal • São Paulo',
+        ],
+        'summary' => [
+            'pt' => 'Portal de notícias de São Paulo construído sobre CMS multi-site próprio do zero: CRUD completo, editor TinyMCE, menus dinâmicos, ticker contínuo, busca e widgets financeiros/clima em cache.',
+            'en' => 'São Paulo news portal running on a custom multi-site CMS built from scratch: full CRUD, TinyMCE editor, dynamic menus, news ticker, search, and cached finance/weather widgets.',
+            'es' => 'Portal de noticias de São Paulo sobre CMS multi-sitio propio: CRUD completo, TinyMCE, menús dinámicos, ticker de noticias, buscador y widgets con caché.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Mapeamento M:N multi-site permitindo publicar em vários portais de um único painel.',
+                'Layout editorial estilo grandes portais com Swiper.js e rotas limpas .htaccess.',
+                'APIs externas de cotação e clima com cache inteligente para baixa latência.',
+            ],
+            'en' => [
+                'M:N multi-site mapping to publish across multiple portals from one admin.',
+                'Major-outlet editorial grid with Swiper.js and clean .htaccess routing.',
+                'Cached external finance and weather API widgets for low latency.',
+            ],
+            'es' => [
+                'Mapeo M:N multi-sitio para publicar en varios portales desde un solo panel.',
+                'Diseño editorial estilo grandes medios con Swiper.js y rutas .htaccess.',
+                'APIs externas de finanzas y clima con caché para mínima latencia.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'CMS Full-Stack, SEO & Infraestrutura',
+            'en' => 'Full-Stack CMS, SEO & Infra',
+            'es' => 'CMS Full-Stack, SEO e Infra',
+        ],
+    ],
+    [
+        'id' => 'jornalocarioca',
+        'index_num' => '07',
+        'name' => 'Jornal O Carioca',
+        'domain' => 'jornalocarioca.com.br',
+        'url' => 'https://jornalocarioca.com.br',
+        'thumb' => 'img/portfolio/jornalocarioca.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'Bootstrap 5', 'Swiper.js', 'SEO News'],
+        'badge' => [
+            'pt' => 'Portal • Rio de Janeiro',
+            'en' => 'News Portal • Rio de Janeiro',
+            'es' => 'Portal • Río de Janeiro',
+        ],
+        'summary' => [
+            'pt' => 'Portal focado no estado do Rio de Janeiro — cotidiano fluminense, turismo, cultura, gastronomia, esportes e negócios — integrado ao motor multi-portal 2Rdev.',
+            'en' => 'Dedicated Rio de Janeiro news portal covering city life, tourism, culture, dining, sports, and business on the 2Rdev multi-portal engine.',
+            'es' => 'Portal dedicado a Río de Janeiro con actualidad, turismo, cultura, gastronomía, deportes y negocios sobre el motor multi-portal 2Rdev.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Editorias segmentadas com navegação ágil e leitura mobile confortável.',
+                'Metatags sociais, Schema NewsArticle e adequação completa à LGPD.',
+                'Operação centralizada no ecossistema da Agência News Virtual.',
+            ],
+            'en' => [
+                'Segmented regional desks with crisp mobile reading experience.',
+                'Social meta tags, NewsArticle schema, and privacy compliance.',
+                'Centralized publishing connected to Agência News Virtual.',
+            ],
+            'es' => [
+                'Secciones regionales segmentadas con lectura móvil ágil.',
+                'Metatags sociales, Schema NewsArticle y cumplimiento LGPD.',
+                'Publicación centralizada en el ecosistema Agência News Virtual.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Engine Multi-Portal & SEO',
+            'en' => 'Multi-Portal Engine & SEO',
+            'es' => 'Motor Multi-Portal y SEO',
+        ],
+    ],
+    [
+        'id' => 'booksense',
+        'index_num' => '08',
+        'name' => 'BookSense',
+        'domain' => 'booksense.com.br',
+        'url' => 'https://booksense.com.br',
+        'thumb' => 'img/portfolio/booksense.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'CSS3', 'Schema', 'SEO Editorial'],
+        'badge' => [
+            'pt' => 'Portal Literário',
+            'en' => 'Literary Portal',
+            'es' => 'Portal Literario',
+        ],
+        'summary' => [
+            'pt' => 'Portal literário dedicado ao mercado editorial: lançamentos, resenhas, entrevistas com autores, feiras literárias e cobertura cultural com ótimo desempenho orgânico.',
+            'en' => 'Literary portal covering the publishing industry: book releases, reviews, author interviews, book fairs, and strong organic search visibility.',
+            'es' => 'Portal literario del sector editorial: lanzamientos, reseñas, entrevistas a autores, ferias del libro y gran visibilidad orgánica.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Tipografia e hierarquia voltadas à retenção de leitores.',
+                'Indexação orgânica para títulos, autores, editoras e resenhas.',
+                'Publicação integrada ao CMS multi-site próprio.',
+            ],
+            'en' => [
+                'Reading-first typography engineered for longer session times.',
+                'Organic search targeting for books, authors, publishers, and reviews.',
+                'Powered by the unified multi-site publishing CMS.',
+            ],
+            'es' => [
+                'Tipografía orientada a lectura cómoda y mayor retención.',
+                'Posicionamiento orgánico para libros, autores y editoriales.',
+                'Gestionado desde el CMS multi-sitio propio.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Engine Multi-Portal, UX & SEO',
+            'en' => 'Multi-Portal Engine, UX & SEO',
+            'es' => 'Motor Multi-Portal, UX y SEO',
+        ],
+    ],
+    [
+        'id' => 'tribunaeconomica',
+        'index_num' => '09',
+        'name' => 'Tribuna Econômica',
+        'domain' => 'tribunaeconomica.com.br',
+        'url' => 'https://tribunaeconomica.com.br',
+        'thumb' => 'img/portfolio/tribunaeconomica.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'PDO', 'SEO B2B', 'VPS'],
+        'badge' => [
+            'pt' => 'Economia & Negócios',
+            'en' => 'Economy & Business',
+            'es' => 'Economía y Negocios',
+        ],
+        'summary' => [
+            'pt' => 'Publicação de macroeconomia, mercado financeiro, investimentos e direito corporativo para executivos e empresários, com visual sóbrio e carregamento instantâneo.',
+            'en' => 'Macroeconomics, markets, investments, and corporate law publication tailored for executives and founders, featuring authoritative design and fast loads.',
+            'es' => 'Publicación de macroeconomía, mercados financieros, inversiones y derecho corporativo para ejecutivos, con diseño sobrio y carga veloz.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Identidade editorial executiva voltada a tomadores de decisão.',
+                'SEO semântico estruturado para conteúdo financeiro e jurídico.',
+                'Infraestrutura enxuta com alta disponibilidade em VPS.',
+            ],
+            'en' => [
+                'Executive editorial styling crafted for decision-makers.',
+                'Semantic SEO structured for financial and corporate analysis.',
+                'Lean VPS deployment tuned for high availability.',
+            ],
+            'es' => [
+                'Identidad editorial ejecutiva para tomadores de decisión.',
+                'SEO semántico para análisis financiero y corporativo.',
+                'Despliegue VPS ligero con alta disponibilidad.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Engine Multi-Portal & SEO',
+            'en' => 'Multi-Portal Engine & SEO',
+            'es' => 'Motor Multi-Portal y SEO',
+        ],
+    ],
+    [
+        'id' => 'realdobrasil',
+        'index_num' => '10',
+        'name' => 'Real do Brasil',
+        'domain' => 'realdobrasil.com.br',
+        'url' => 'https://realdobrasil.com.br',
+        'thumb' => 'img/portfolio/realdobrasil.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'Cache', 'LGPD', 'SEO'],
+        'badge' => [
+            'pt' => 'Cobertura Nacional',
+            'en' => 'National News',
+            'es' => 'Cobertura Nacional',
+        ],
+        'summary' => [
+            'pt' => 'Portal de cobertura nacional e conjuntura brasileira integrado à rede de mídia digital, otimizado para suportar picos de audiência com baixo consumo de servidor.',
+            'en' => 'National news outlet covering Brazilian affairs inside the digital media network, tuned to handle traffic spikes with minimal server overhead.',
+            'es' => 'Portal de cobertura nacional sobre la actualidad brasileña, optimizado para picos de tráfico con mínimo consumo en servidor.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Cache enxuto e consultas SQL otimizadas para alto volume de leitores.',
+                'Estrutura responsiva mobile-first com navegação clara por editorias.',
+                'Adequação LGPD, sitemaps automáticos e dados estruturados.',
+            ],
+            'en' => [
+                'Lean caching and indexed SQL ready for breaking-news spikes.',
+                'Responsive mobile-first layout with clear editorial navigation.',
+                'Privacy compliance, automatic sitemaps, and structured data.',
+            ],
+            'es' => [
+                'Caché ligero y SQL indexado para picos de audiencia.',
+                'Diseño mobile-first responsivo con navegación clara.',
+                'Cumplimiento LGPD, sitemaps automáticos y datos estructurados.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Engine Multi-Portal & Performance',
+            'en' => 'Multi-Portal Engine & Performance',
+            'es' => 'Motor Multi-Portal y Rendimiento',
+        ],
+    ],
+    [
+        'id' => 'revistatechnews',
+        'index_num' => '11',
+        'name' => 'Revista Tech News',
+        'domain' => 'revistatechnews.com.br',
+        'url' => 'https://revistatechnews.com.br',
+        'thumb' => 'img/portfolio/revistatechnews.webp',
+        'category' => 'portal',
+        'schema_type' => 'WebSite',
+        'year' => '2025–2026',
+        'tech' => ['PHP 8', 'MySQL', 'JavaScript', 'Core Web Vitals', 'SEO'],
+        'badge' => [
+            'pt' => 'Tecnologia & IA',
+            'en' => 'Tech & AI Magazine',
+            'es' => 'Tecnología e IA',
+        ],
+        'summary' => [
+            'pt' => 'Revista digital com cobertura diária de inteligência artificial, startups, hardware, cibersegurança e inovação — projetada para o público tech exigente em velocidade.',
+            'en' => 'Digital magazine covering AI, startups, hardware, cybersecurity, and innovation daily — built for a tech-savvy audience that expects instant loads.',
+            'es' => 'Revista digital con cobertura diaria de IA, startups, hardware, ciberseguridad e innovación, diseñada para una audiencia tech exigente.',
+        ],
+        'highlights' => [
+            'pt' => [
+                'Performance otimizada para Core Web Vitals em dispositivos móveis.',
+                'Marcação estruturada para snippets ricos e Google Discover.',
+                'Sincronização editorial contínua com a rede Agência News Virtual.',
+            ],
+            'en' => [
+                'Performance tuned for mobile Core Web Vitals.',
+                'Rich structured markup tailored for SERPs and Discover.',
+                'Continuous editorial sync with Agência News Virtual.',
+            ],
+            'es' => [
+                'Rendimiento optimizado para Core Web Vitals móviles.',
+                'Marcado estructurado listo para snippets y Discover.',
+                'Sincronización editorial continua con Agência News Virtual.',
+            ],
+        ],
+        'role' => [
+            'pt' => 'Engine Multi-Portal, UI & SEO',
+            'en' => 'Multi-Portal Engine, UI & SEO',
+            'es' => 'Motor Multi-Portal, UI y SEO',
+        ],
+    ],
+];

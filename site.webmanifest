@@ -1,0 +1,22 @@
+{
+  "name": "2Rdev — Renan Ramadan",
+  "short_name": "2Rdev",
+  "description": "Portfólio de Renan Ramadan — Desenvolvedor Web Sênior, Sistemas SaaS/ERP e SEO Técnico.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#021820",
+  "theme_color": "#006079",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "img/og-image.jpg",
+      "sizes": "1080x1080",
+      "type": "image/jpeg"
+    }
+  ]
+}

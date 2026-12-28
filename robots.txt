@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+Sitemap: https://www.2rdev.com.br/sitemap.xml
