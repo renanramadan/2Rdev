@@ -68,7 +68,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                 <span class="terminal-path" id="terminal-path" aria-hidden="true">~</span>
             </div>
 
-            <nav class="header-nav" aria-label="Navegação principal">
+            <nav class="header-nav" aria-label="<?= e($t['nav']['main_aria']) ?>">
                 <a class="nav-link is-active" href="#perfil" data-path="<?= e($t['nav']['paths']['perfil']) ?>"><?= e($t['nav']['profile']) ?></a>
                 <a class="nav-link" href="#sobre" data-path="<?= e($t['nav']['paths']['sobre']) ?>"><?= e($t['nav']['about']) ?></a>
                 <a class="nav-link" href="#habilidades" data-path="<?= e($t['nav']['paths']['habilidades']) ?>"><?= e($t['nav']['stack']) ?></a>
@@ -112,7 +112,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
     </header>
 
     <!-- Mobile Drawer -->
-    <div class="mobile-drawer" id="mobile-drawer" aria-label="Menu mobile">
+    <div class="mobile-drawer" id="mobile-drawer" aria-label="<?= e($t['nav']['mobile_aria']) ?>">
         <nav class="mobile-nav">
             <a href="#perfil"><?= e($t['nav']['profile']) ?></a>
             <a href="#sobre"><?= e($t['nav']['about']) ?></a>
@@ -577,9 +577,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                 <?= uiIcon('close', 20) ?>
             </button>
 
-            <div class="modal-thumb-wrap">
-                <img id="modal-img" src="" alt="" width="800" height="500">
-            </div>
+            <div class="modal-thumb-wrap" id="modal-thumb-wrap"></div>
 
             <div class="modal-body">
                 <span class="section-tag" id="modal-tag"></span>

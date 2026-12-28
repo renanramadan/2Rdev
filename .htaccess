@@ -13,8 +13,10 @@ AddDefaultCharset UTF-8
     # RewriteCond %{HTTPS} !=on
     # RewriteRule ^(.*)$ https://www.2rdev.com.br/$1 [R=301,L]
 
-    # Rotas limpas trilíngues: /pt/ , /en/ , /es/
-    RewriteRule ^(pt|en|es)/?$ index.php?lang=$1 [L,QSA]
+    # Redireciona /pt/ para / (evita URL duplicada) e mantém rotas limpas /en/ e /es/
+    RewriteCond %{REQUEST_URI} ^(.*)/pt/?$ [NC]
+    RewriteRule ^pt/?$ %1/ [R=301,L]
+    RewriteRule ^(en|es)/?$ index.php?lang=$1 [L,QSA]
 </IfModule>
 
 <IfModule mod_deflate.c>

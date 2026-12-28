@@ -1,19 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.2rdev.com.br/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.2rdev.com.br/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://www.2rdev.com.br/en/" />
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://www.2rdev.com.br/es/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.2rdev.com.br/" />
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/renan-ramadan.webp</image:loc>
+      <image:title>Renan Ramadan — Desenvolvedor Full-Stack 2Rdev</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/og-image-1200x630.jpg</image:loc>
+      <image:title>Logo 2Rdev — Renan Ramadan</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/gprod.webp</image:loc>
+      <image:title>gProd — MES/ERP e PCP SaaS</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/minhasminis.webp</image:loc>
+      <image:title>MinhasMinis — Plataforma para colecionadores</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/agencianewsvirtual.webp</image:loc>
+      <image:title>Agência News Virtual — Hub Editorial e PR Digital</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/pgmcertificadora.webp</image:loc>
+      <image:title>PGM Certificadora — Certificado Digital</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/thaismvalente.webp</image:loc>
+      <image:title>Thais M. Valente — Boutique da Agatha</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/jornalopaulistao.webp</image:loc>
+      <image:title>Jornal O Paulistão — Portal de Notícias</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/jornalocarioca.webp</image:loc>
+      <image:title>Jornal O Carioca — Portal de Notícias</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/booksense.webp</image:loc>
+      <image:title>BookSense — Portal Literário</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/tribunaeconomica.webp</image:loc>
+      <image:title>Tribuna Econômica — Economia e Negócios</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/realdobrasil.webp</image:loc>
+      <image:title>Real do Brasil — Cobertura Nacional</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.2rdev.com.br/img/portfolio/revistatechnews.webp</image:loc>
+      <image:title>Revista Tech News — Tecnologia e IA</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.2rdev.com.br/en/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.2rdev.com.br/" />
@@ -23,7 +76,7 @@
   </url>
   <url>
     <loc>https://www.2rdev.com.br/es/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://www.2rdev.com.br/" />

@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 return [
     'meta' => [
-        'title' => 'Renan Ramadan — Full-Stack Developer PHP, MySQL & HTMX | 2Rdev',
-        'description' => 'Portfolio of Renan Ramadan (2Rdev). Full-Stack Web Developer specializing in PHP, MySQL, HTMX, Bootstrap, JavaScript, MES/ERP SaaS (gProd), MinhasMinis, and SEO-engineered news portals.',
+        'title' => 'Renan Ramadan — Full-Stack PHP, MySQL & HTMX Dev | 2Rdev',
+        'description' => 'Portfolio of Renan Ramadan (2Rdev): Full-Stack PHP, MySQL, JavaScript & HTMX developer. Creator of gProd, MinhasMinis, and high-speed SEO portals.',
         'keywords' => 'Renan Ramadan, 2Rdev, Full-Stack Developer, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, gProd, MinhasMinis, Agência News Virtual, Technical SEO, ERP, PCP',
         'og_title' => 'Renan Ramadan — Full-Stack Developer | 2Rdev',
         'og_description' => 'Practical and intuitive web solutions driving real results since 2005. CEO & Founder of gProd, creator of MinhasMinis, Agência News Virtual, and a digital news network.',
@@ -24,6 +24,8 @@ return [
         'lang_label' => 'Select language',
         'menu_open' => 'Open menu',
         'menu_close' => 'Close menu',
+        'main_aria' => 'Main navigation',
+        'mobile_aria' => 'Mobile menu',
         'paths' => [
             'perfil' => '~',
             'sobre' => '~/about',

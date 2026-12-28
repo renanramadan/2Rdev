@@ -237,6 +237,9 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
     <link rel="apple-touch-icon" href="<?= e(assetUrl('img/og-image.jpg')) ?>">
     <link rel="manifest" href="<?= e(assetUrl('site.webmanifest')) ?>">
 
+    <!-- LCP Image Preload -->
+    <link rel="preload" as="image" href="<?= e(assetUrl('img/renan-ramadan.webp')) ?>" fetchpriority="high">
+
     <!-- Fonts: Inter + Fira Code + Montserrat (logo 2Rdev) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

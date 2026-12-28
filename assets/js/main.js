@@ -229,7 +229,7 @@
         let payload = { projects: {}, labels: {}, whatsapp: '' };
         try { payload = JSON.parse(dataEl.textContent || '{}'); } catch (e) {}
 
-        const elImg = document.getElementById('modal-img');
+        const elThumbWrap = document.getElementById('modal-thumb-wrap');
         const elTag = document.getElementById('modal-tag');
         const elTitle = document.getElementById('modal-title');
         const elDomain = document.getElementById('modal-domain');
@@ -271,8 +271,18 @@
             if (!p) return;
             lastFocused = trigger || document.activeElement;
 
-            elImg.src = p.thumbUrl;
-            elImg.alt = p.name + ' — ' + p.domain;
+            if (elThumbWrap) {
+                let img = elThumbWrap.querySelector('img');
+                if (!img) {
+                    img = document.createElement('img');
+                    img.width = 800;
+                    img.height = 500;
+                    img.decoding = 'async';
+                    elThumbWrap.appendChild(img);
+                }
+                img.src = p.thumbUrl;
+                img.alt = p.name + ' — ' + p.domain;
+            }
             elTag.textContent = p.index + ' · ' + p.badge;
             elTitle.textContent = p.name;
             elDomain.textContent = p.domain;
