@@ -101,6 +101,28 @@
         });
     }
 
+    // 2b) Efeito espacial 3D + paralaxe na foto orbital do Hero
+    const heroOrbit = document.getElementById('hero-orbit');
+    if (heroOrbit && isFinePointer && !prefersReducedMotion) {
+        heroOrbit.addEventListener('mouseenter', () => {
+            heroOrbit.classList.add('is-tracking');
+        });
+        heroOrbit.addEventListener('mousemove', (e) => {
+            const rect = heroOrbit.getBoundingClientRect();
+            const nx = Math.max(-1, Math.min(1, ((e.clientX - rect.left) / rect.width) * 2 - 1));
+            const ny = Math.max(-1, Math.min(1, ((e.clientY - rect.top) / rect.height) * 2 - 1));
+            heroOrbit.style.transform = `rotateX(${(-ny * 10).toFixed(2)}deg) rotateY(${(nx * 10).toFixed(2)}deg) translateY(-4px)`;
+            heroOrbit.style.setProperty('--px', `${(-nx * 7).toFixed(2)}px`);
+            heroOrbit.style.setProperty('--py', `${(-ny * 7).toFixed(2)}px`);
+        }, { passive: true });
+        heroOrbit.addEventListener('mouseleave', () => {
+            heroOrbit.classList.remove('is-tracking');
+            heroOrbit.style.transform = '';
+            heroOrbit.style.setProperty('--px', '0px');
+            heroOrbit.style.setProperty('--py', '0px');
+        });
+    }
+
     // 3) Breadcrumb de terminal dinâmico + link ativo no header
     const pathEl = document.getElementById('terminal-path');
     const navLinks = Array.from(document.querySelectorAll('.header-nav .nav-link[href^="#"]'));

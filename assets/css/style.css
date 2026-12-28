@@ -701,11 +701,12 @@ button {
     gap: 12px;
 }
 
-/* Emblema Orbital da Logo 2Rdev */
+/* Emblema Orbital da Foto 2Rdev (Hover Espacial 3D + Zoom) */
 .hero-visual {
     display: flex;
     justify-content: center;
     align-items: center;
+    perspective: 900px;
 }
 
 .orbit-wrap {
@@ -715,12 +716,21 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
+    transform-style: preserve-3d;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+    cursor: pointer;
+}
+
+.orbit-wrap.is-tracking {
+    transition: transform 0.08s linear;
 }
 
 .orbit-ring {
     position: absolute;
     border-radius: 50%;
     pointer-events: none;
+    transition: border-color 0.35s ease, box-shadow 0.35s ease, scale 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .orbit-ring-1 {
@@ -732,6 +742,17 @@ button {
     inset: 22px;
     border: 1px dashed rgba(255, 222, 89, 0.22);
     animation: spin-slow 38s linear infinite;
+}
+
+.orbit-wrap:hover .orbit-ring-1 {
+    border-color: rgba(56, 189, 248, 0.42);
+    box-shadow: 0 0 28px rgba(0, 180, 216, 0.18);
+    scale: 1.045;
+}
+
+.orbit-wrap:hover .orbit-ring-2 {
+    border-color: rgba(255, 222, 89, 0.52);
+    scale: 1.06;
 }
 
 @keyframes spin-slow {
@@ -752,6 +773,23 @@ button {
     box-shadow:
         0 0 46px rgba(0, 180, 216, 0.32),
         0 0 90px rgba(255, 222, 89, 0.14);
+    transform-style: preserve-3d;
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+}
+
+.orbit-wrap:hover .emblem-core {
+    transform: translateZ(18px);
+    box-shadow:
+        0 0 58px rgba(0, 180, 216, 0.48),
+        0 0 110px rgba(255, 222, 89, 0.24);
+}
+
+.avatar-frame {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--color-surface);
 }
 
 .avatar-photo {
@@ -762,6 +800,13 @@ button {
     object-position: center 20%;
     display: block;
     background: var(--color-surface);
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    will-change: transform;
+}
+
+.orbit-wrap:hover .avatar-photo {
+    transform: scale(1.09) translate(var(--px, 0px), var(--py, 0px));
+    filter: contrast(1.04) saturate(1.08);
 }
 
 .online-badge {
@@ -781,6 +826,12 @@ button {
     padding: 5px 11px;
     border-radius: var(--radius-pill);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.orbit-wrap:hover .online-badge {
+    transform: translateZ(34px) translateY(-2px);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55), 0 0 16px rgba(74, 222, 128, 0.22);
 }
 
 /* Scroll Indicator */
@@ -1725,4 +1776,8 @@ html.js-enabled [data-reveal].is-visible {
         transition-duration: 0.01ms !important;
     }
     html.js-enabled [data-reveal] { opacity: 1; transform: none; }
+    .orbit-wrap:hover,
+    .orbit-wrap:hover .emblem-core,
+    .orbit-wrap:hover .avatar-photo,
+    .orbit-wrap:hover .online-badge { transform: none; }
 }

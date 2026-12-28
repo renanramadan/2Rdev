@@ -193,19 +193,21 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                 </div>
 
                 <div class="hero-visual">
-                    <div class="orbit-wrap">
+                    <div class="orbit-wrap" id="hero-orbit">
                         <div class="orbit-ring orbit-ring-1" aria-hidden="true"></div>
                         <div class="orbit-ring orbit-ring-2" aria-hidden="true"></div>
                         <div class="emblem-core">
-                            <img
-                                src="<?= e(assetUrl('img/renan-ramadan.webp')) ?>"
-                                alt="<?= e($siteConfig['author_short']) ?> — 2Rdev"
-                                class="avatar-photo"
-                                width="268"
-                                height="268"
-                                fetchpriority="high"
-                                decoding="async"
-                            >
+                            <div class="avatar-frame">
+                                <img
+                                    src="<?= e(assetUrl('img/renan-ramadan.webp')) ?>"
+                                    alt="<?= e($siteConfig['author_short']) ?> — 2Rdev"
+                                    class="avatar-photo"
+                                    width="268"
+                                    height="268"
+                                    fetchpriority="high"
+                                    decoding="async"
+                                >
+                            </div>
                         </div>
                         <div class="online-badge">
                             <span class="status-dot" aria-hidden="true"></span>

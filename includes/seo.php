@@ -112,7 +112,9 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
                 '@type' => 'Person',
                 '@id' => SITE_CANONICAL_ORIGIN . '/#person',
                 'name' => $siteConfig['author_full'],
-                'alternateName' => $siteConfig['author_short'],
+                'givenName' => 'Renan',
+                'familyName' => 'Ramadan Youssef Torres',
+                'alternateName' => ['Renan Ramadan', '2Rdev'],
                 'jobTitle' => $meta['schema_job_title'],
                 'url' => SITE_CANONICAL_ORIGIN . '/',
                 'email' => 'mailto:' . $siteConfig['email'],
@@ -194,7 +196,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
     <title><?= e($meta['title']) ?></title>
     <meta name="description" content="<?= e($meta['description']) ?>">
     <meta name="keywords" content="<?= e($meta['keywords']) ?>">
-    <meta name="author" content="<?= e($siteConfig['author_short']) ?>">
+    <meta name="author" content="<?= e($siteConfig['author_full']) ?>">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
@@ -221,7 +223,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
     <meta property="og:locale:alternate" content="<?= e($info['og_locale']) ?>">
 <?php endforeach; ?>
     <meta property="profile:first_name" content="Renan">
-    <meta property="profile:last_name" content="Ramadan">
+    <meta property="profile:last_name" content="Ramadan Youssef Torres">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">

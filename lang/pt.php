@@ -5,7 +5,7 @@ return [
     'meta' => [
         'title' => 'Renan Ramadan — Dev Full-Stack PHP, MySQL & HTMX | 2Rdev',
         'description' => 'Portfólio de Renan Ramadan (2Rdev): Dev Full-Stack PHP, MySQL, JavaScript e HTMX. Criador do gProd, MinhasMinis e portais com SEO técnico avançado.',
-        'keywords' => 'Renan Ramadan, 2Rdev, Desenvolvedor Full-Stack, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, gProd, MinhasMinis, Agência News Virtual, SEO Técnico, ERP, PCP, Rio de Janeiro',
+        'keywords' => 'Renan Ramadan Youssef Torres, Renan Ramadan, 2Rdev, Desenvolvedor Full-Stack, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, gProd, MinhasMinis, Agência News Virtual, SEO Técnico, ERP, PCP, Rio de Janeiro',
         'og_title' => 'Renan Ramadan — Desenvolvedor Full-Stack | 2Rdev',
         'og_description' => 'Soluções web práticas e intuitivas desde 2005. CEO & Founder do gProd, criador do MinhasMinis, Agência News Virtual e de uma rede completa de portais.',
         'og_image_alt' => 'Logo 2Rdev — Renan Ramadan Desenvolvedor Full-Stack',
@@ -36,7 +36,7 @@ return [
         ],
     ],
     'hero' => [
-        'terminal' => 'root@2rdev.com.br:~#',
+        'terminal' => 'root@2rdev:~#',
         'first_name' => 'Renan',
         'last_name' => 'Ramadan.',
         'typewriter' => [
