@@ -1,0 +1,56 @@
+# 2Rdev — Renan Ramadan (Renan Ramadan Youssef Torres)
+
+> Official portfolio of 2Rdev, founded by Renan Ramadan (full name: Renan Ramadan Youssef Torres) — Senior Full-Stack Web Developer based in Rio de Janeiro, Brazil, building web solutions since 2005 with 20+ years of experience as a Systems/Process Analyst (ERP/PCP) in high-end industries. CEO & Founder of gProd. Specialist in PHP 8, MySQL, JavaScript, HTMX, Bootstrap, multi-site news CMS, technical SEO/GEO, and strategic AI-assisted engineering with Gemini, GPT, and Claude.
+
+## Identity & Contact
+
+- Full Name: Renan Ramadan Youssef Torres
+- Professional Name / Brand: Renan Ramadan / 2Rdev
+- Role: CEO & Founder at gProd | Full-Stack Web Developer
+- Location: Rio de Janeiro, RJ, Brazil (Remote — Brazil & Worldwide)
+- Website: https://www.2rdev.com.br/
+- Email: renanramadan@gmail.com
+- WhatsApp: https://wa.me/5521964380356 (+55 21 96438-0356)
+- LinkedIn: https://www.linkedin.com/in/renanramadan/
+- GitHub: https://github.com/renanramadan
+- Instagram: https://www.instagram.com/2r.dev
+
+## Languages / Canonical Versions
+
+- [Português (Brasil)](https://www.2rdev.com.br/): Primary version (`pt-BR`)
+- [English (US)](https://www.2rdev.com.br/en/): English version (`en-US`)
+- [Español (España)](https://www.2rdev.com.br/es/): Spanish version (`es-ES`)
+- [XML Sitemap](https://www.2rdev.com.br/sitemap.xml): Multilingual sitemap with image entries
+
+## Core Technical Stack
+
+- Backend & Database: PHP 8 (OOP, PDO), MySQL, REST APIs, Linux / LAMP
+- Frontend: HTML5, CSS3, JavaScript (Vanilla, AJAX), HTMX, Bootstrap, TypeScript
+- Tooling & Architecture: Git, GitHub, VS Code, `.htaccess` routing, VPS performance tuning (zero N+1 queries, low PHP memory footprint)
+- Search & Content: Technical SEO, Schema.org JSON-LD (`@graph`), Core Web Vitals, GEO (`llms.txt`)
+- AI & LLMs: Google Gemini, OpenAI GPT, Anthropic Claude (AI-assisted engineering, automation, and LLM integration)
+- Industrial Domain: MES/ERP, PCP (Production Planning & Control), Promob Catalog/XML integration, NF-e
+
+## Career & Education
+
+- CEO & Founder | MES/ERP & PCP Architect at gProd (May 2025 – Present)
+- Full-Stack Web Developer at 2Rdev (Apr 2025 – Present)
+- ERP Process Analyst at The Best Fábrica de Móveis (May 2025 – Present)
+- ERP Process Analyst at Roma Mobili Indústria (Sep 2021 – May 2025)
+- Co-Founder & Internal Systems at SWR Trader (Nov 2019 – Sep 2021)
+- Process & ERP Analyst at Lacca Móveis (Feb 2013 – Jul 2019)
+- Education: Análise e Desenvolvimento de Sistemas — Estácio; Técnico em Informática — Faculdades Integradas Simonsen
+
+## Portfolio Projects
+
+- [gProd](https://gprod.com.br): Vertical MES/ERP & PCP SaaS for custom woodworking and high-end furniture factories (shop-floor barcode scanning, Promob/XML import, dynamic inventory conversion, NF-e).
+- [MinhasMinis](https://minhasminis.com.br): Community web platform for Hot Wheels and diecast collectors with hundreds of daily active users (public profiles, PDF catalog export, rankings, activity feed, ViaCEP, PHPMailer).
+- [Agência News Virtual](https://agencianewsvirtual.com.br): Central digital PR hub distributing press releases and sponsored content across an integrated network of SEO-ready news portals.
+- [PGM Certificadora](https://pgmcertificadora.com.br): Corporate conversion website for e-CPF and e-CNPJ digital certificate issuance online and via videoconference.
+- [Thais M. Valente](https://thaismvalente.com.br): Official author website showcasing the book *Boutique da Agatha: Crônicas de uma guardiã do tempo por acidente* and press articles.
+- [Jornal O Paulistão](https://jornalopaulistao.com.br): São Paulo news portal built on a custom multi-site CMS (full CRUD, TinyMCE, Swiper.js, dynamic menus, cached finance/weather widgets).
+- [Jornal O Carioca](https://jornalocarioca.com.br): Rio de Janeiro news portal covering city life, culture, tourism, dining, sports, and business.
+- [BookSense](https://booksense.com.br): Literary portal covering book releases, reviews, author interviews, and publishing industry news.
+- [Tribuna Econômica](https://tribunaeconomica.com.br): Macroeconomics, capital markets, investments, and corporate law publication for executives and founders.
+- [Real do Brasil](https://realdobrasil.com.br): National news portal covering Brazilian affairs, tuned for traffic spikes with lean server overhead.
+- [Revista Tech News](https://revistatechnews.com.br): Daily digital magazine covering artificial intelligence, startups, hardware, cybersecurity, and innovation.

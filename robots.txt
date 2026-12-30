@@ -1,6 +1,48 @@
 User-agent: *
 Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
 
+# AI Search & Generative Crawlers (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /config/
+Disallow: /data/
+Disallow: /includes/
+Disallow: /lang/
+
+User-agent: Applebot-Extended
+Allow: /
 Disallow: /config/
 Disallow: /data/
 Disallow: /includes/

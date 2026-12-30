@@ -211,6 +211,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
     <link rel="alternate" hreflang="en-US" href="<?= e(canonicalUrl('en')) ?>">
     <link rel="alternate" hreflang="es-ES" href="<?= e(canonicalUrl('es')) ?>">
     <link rel="alternate" hreflang="x-default" href="<?= e(canonicalUrl('pt')) ?>">
+    <link rel="alternate" type="text/plain" title="LLMs Context" href="<?= e(SITE_CANONICAL_ORIGIN . '/llms.txt') ?>">
 
     <!-- Open Graph / Meta -->
     <meta property="og:type" content="profile">
