@@ -62,7 +62,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
     <header class="site-header" id="site-header">
         <div class="container header-inner">
             <div class="brand-group">
-                <a href="#perfil" class="logo logo-sm" aria-label="2Rdev — <?= e($siteConfig['author_short']) ?>">
+                <a href="#perfil" class="logo logo-sm" aria-label="2Rdev - <?= e($siteConfig['author_short']) ?>">
                     <span class="logo-2r">2R</span><span class="logo-dev">dev</span>
                 </a>
                 <span class="terminal-path" id="terminal-path" aria-hidden="true">~</span>
@@ -200,7 +200,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                             <div class="avatar-frame">
                                 <img
                                     src="<?= e(assetUrl('img/renan-ramadan.webp')) ?>"
-                                    alt="<?= e($siteConfig['author_short']) ?> — 2Rdev"
+                                    alt="<?= e($siteConfig['author_short']) ?> - 2Rdev"
                                     class="avatar-photo"
                                     width="268"
                                     height="268"
@@ -393,7 +393,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                             >
                                 <img
                                     src="<?= e(assetUrl($project['thumb'])) ?>"
-                                    alt="<?= e($project['name'] . ' — ' . $project['badge'][$lang]) ?>"
+                                    alt="<?= e($project['name'] . ' - ' . $project['badge'][$lang]) ?>"
                                     class="project-thumb"
                                     width="800"
                                     height="500"
@@ -512,16 +512,6 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
                         <span><?= e($t['contact']['socials']['github']) ?></span>
                     </a>
                     <a
-                        href="<?= e($siteConfig['socials']['instagram']) ?>"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="social-square"
-                        data-spotlight
-                    >
-                        <?= uiIcon('instagram', 26) ?>
-                        <span><?= e($t['contact']['socials']['instagram']) ?></span>
-                    </a>
-                    <a
                         href="mailto:<?= e($siteConfig['email']) ?>"
                         class="social-square"
                         data-spotlight
@@ -538,7 +528,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
     <footer class="site-footer">
         <div class="container footer-inner">
             <span class="footer-copy">
-                &copy; 2005–<?= $currentYear ?> <a href="<?= e(SITE_CANONICAL_ORIGIN) ?>">2rdev.com</a> — <?= e($siteConfig['author_short']) ?>. <?= e($t['footer']['rights']) ?>
+                &copy; 2005–<?= $currentYear ?> <a href="<?= e(SITE_CANONICAL_ORIGIN) ?>">2rdev.com</a> - <?= e($siteConfig['author_short']) ?>. <?= e($t['footer']['rights']) ?>
             </span>
 
             <div class="footer-right">

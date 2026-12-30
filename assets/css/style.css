@@ -1,5 +1,5 @@
 /* ==========================================================================
-   2Rdev — Dark Obsidian Developer-Editorial Design System
+   2Rdev - Dark Obsidian Developer-Editorial Design System
    Inspirado na estética minimalista de alissonlimadev.com × marca 2Rdev
    ========================================================================== */
 
@@ -269,7 +269,7 @@ button {
 }
 
 /* ==========================================================================
-   LOGO 2Rdev — ESPAÇAMENTOS EXATOS PRESERVADOS
+   LOGO 2Rdev - ESPAÇAMENTOS EXATOS PRESERVADOS
    ========================================================================== */
 .logo {
     display: inline-flex;
@@ -953,7 +953,7 @@ button {
 }
 
 /* ==========================================================================
-   [ 02 ] Stack — Marquee Infinito + Grid de Tiles
+   [ 02 ] Stack - Marquee Infinito + Grid de Tiles
    ========================================================================== */
 .marquee-wrap {
     position: relative;

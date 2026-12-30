@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 return [
     'meta' => [
-        'title' => 'Renan Ramadan — Full-Stack PHP, MySQL & HTMX Dev | 2Rdev',
+        'title' => 'Renan Ramadan - Full-Stack PHP, MySQL & HTMX Dev | 2Rdev',
         'description' => 'Portfolio of Renan Ramadan (2Rdev): Full-Stack PHP, MySQL, JavaScript & HTMX developer. Creator of gProd, MinhasMinis, and high-speed SEO portals.',
         'keywords' => 'Renan Ramadan Youssef Torres, Renan Ramadan, 2Rdev, Full-Stack Developer, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, Gemini, GPT, Claude, Generative AI, gProd, MinhasMinis, Agência News Virtual, Technical SEO, ERP, PCP',
-        'og_title' => 'Renan Ramadan — Full-Stack Developer | 2Rdev',
+        'og_title' => 'Renan Ramadan - Full-Stack Developer | 2Rdev',
         'og_description' => 'Practical and intuitive web solutions driving real results since 2005. CEO & Founder of gProd, creator of MinhasMinis, Agência News Virtual, and a digital news network.',
-        'og_image_alt' => '2Rdev Logo — Renan Ramadan Full-Stack Developer',
+        'og_image_alt' => '2Rdev Logo - Renan Ramadan Full-Stack Developer',
         'schema_job_title' => 'CEO & Founder at gProd | Full-Stack Web Developer',
         'schema_description' => 'Full-stack web developer coding since 2005 in Rio de Janeiro, with 20+ years in industrial ERP/PCP processes. Specialist in PHP, MySQL, HTMX, Bootstrap, JavaScript, and technical SEO.',
         'service_type' => 'Full-Stack Web Development, MES/ERP SaaS & SEO Portals',
@@ -57,7 +57,7 @@ return [
         'h2_accent' => 'about me.',
         'lead' => 'I am <strong class="hl">Renan Ramadan</strong>, a Full-Stack Web Developer focused on <strong class="hl">PHP, MySQL, JavaScript, HTMX, and Bootstrap</strong>, combining software engineering with real-world business insight.',
         'p1' => 'I started coding in <strong class="hl">2005</strong> with Pascal and Delphi and built 20+ years of hands-on experience as a Systems/Process Analyst (ERP/PCP) in high-end industries in Rio de Janeiro.',
-        'p2' => 'With a degree in <strong class="hl">Systems Analysis &amp; Development (Estácio)</strong> and an IT Technical Diploma, I now lead <strong class="hl">gProd</strong> (a vertical MES/ERP SaaS) and craft custom platforms and portals through <strong class="hl">2Rdev</strong> — pairing solid engineering fundamentals with strategic use of <strong class="hl">Gemini, GPT, and Claude</strong> to accelerate delivery and integrate AI into products.',
+        'p2' => 'With a degree in <strong class="hl">Systems Analysis &amp; Development (Estácio)</strong> and an IT Technical Diploma, I now lead <strong class="hl">gProd</strong> (a vertical MES/ERP SaaS) and craft custom platforms and portals through <strong class="hl">2Rdev</strong>, pairing solid engineering fundamentals with strategic use of <strong class="hl">Gemini, GPT, and Claude</strong> to accelerate delivery and integrate AI into products.',
         'stat_big_num' => '21+',
         'stat_big_text' => 'years of tech, processes & web',
         'card_mode_label' => 'WORK MODE',
@@ -149,7 +149,7 @@ return [
         'tag' => '[ 04 ] PORTFOLIO',
         'h2_white' => 'Portfolio of',
         'h2_accent' => 'sites & systems.',
-        'subtitle' => 'Live screenshots of the products I built — SaaS platforms, communities, corporate websites, and a full network of news portals.',
+        'subtitle' => 'Live screenshots of the products I built, including SaaS platforms, communities, corporate websites, and a full network of news portals.',
         'filters' => [
             'all' => 'All',
             'saas' => 'Systems & SaaS',
@@ -182,7 +182,6 @@ return [
             'whatsapp' => 'WhatsApp',
             'linkedin' => 'LinkedIn',
             'github' => 'GitHub',
-            'instagram' => 'Instagram',
             'email' => 'Email',
         ],
     ],

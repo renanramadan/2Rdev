@@ -1,19 +1,18 @@
-# 2Rdev — Renan Ramadan (Renan Ramadan Youssef Torres)
+# 2Rdev - Renan Ramadan (Renan Ramadan Youssef Torres)
 
-> Official portfolio of 2Rdev, founded by Renan Ramadan (full name: Renan Ramadan Youssef Torres) — Senior Full-Stack Web Developer based in Rio de Janeiro, Brazil, building web solutions since 2005 with 20+ years of experience as a Systems/Process Analyst (ERP/PCP) in high-end industries. CEO & Founder of gProd. Specialist in PHP 8, MySQL, JavaScript, HTMX, Bootstrap, multi-site news CMS, technical SEO/GEO, and strategic AI-assisted engineering with Gemini, GPT, and Claude.
+> Official portfolio of 2Rdev, founded by Renan Ramadan (full name: Renan Ramadan Youssef Torres), Senior Full-Stack Web Developer based in Rio de Janeiro, Brazil, building web solutions since 2005 with 20+ years of experience as a Systems/Process Analyst (ERP/PCP) in high-end industries. CEO & Founder of gProd. Specialist in PHP 8, MySQL, JavaScript, HTMX, Bootstrap, multi-site news CMS, technical SEO/GEO, and strategic AI-assisted engineering with Gemini, GPT, and Claude.
 
 ## Identity & Contact
 
 - Full Name: Renan Ramadan Youssef Torres
 - Professional Name / Brand: Renan Ramadan / 2Rdev
 - Role: CEO & Founder at gProd | Full-Stack Web Developer
-- Location: Rio de Janeiro, RJ, Brazil (Remote — Brazil & Worldwide)
+- Location: Rio de Janeiro, RJ, Brazil (Remote - Brazil & Worldwide)
 - Website: https://www.2rdev.com/
 - Email: renanramadan@gmail.com
 - WhatsApp: https://wa.me/5521964380356 (+55 21 96438-0356)
 - LinkedIn: https://www.linkedin.com/in/renanramadan/
 - GitHub: https://github.com/renanramadan
-- Instagram: https://www.instagram.com/2r.dev
 
 ## Languages / Canonical Versions
 
@@ -39,7 +38,7 @@
 - ERP Process Analyst at Roma Mobili Indústria (Sep 2021 – May 2025)
 - Co-Founder & Internal Systems at SWR Trader (Nov 2019 – Sep 2021)
 - Process & ERP Analyst at Lacca Móveis (Feb 2013 – Jul 2019)
-- Education: Análise e Desenvolvimento de Sistemas — Estácio; Técnico em Informática — Faculdades Integradas Simonsen
+- Education: Análise e Desenvolvimento de Sistemas - Estácio; Técnico em Informática - Faculdades Integradas Simonsen
 
 ## Portfolio Projects
 

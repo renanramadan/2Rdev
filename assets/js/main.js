@@ -303,7 +303,7 @@
                     elThumbWrap.appendChild(img);
                 }
                 img.src = p.thumbUrl;
-                img.alt = p.name + ' — ' + p.domain;
+                img.alt = p.name + ' - ' + p.domain;
             }
             elTag.textContent = p.index + ' · ' + p.badge;
             elTitle.textContent = p.name;

@@ -29,7 +29,6 @@ $siteConfig = [
     'socials' => [
         'linkedin' => 'https://www.linkedin.com/in/renanramadan/',
         'github' => 'https://github.com/renanramadan',
-        'instagram' => 'https://www.instagram.com/2r.dev',
     ],
     'langs' => [
         'pt' => [

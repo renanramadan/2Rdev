@@ -58,7 +58,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
                 '@type' => 'WebSite',
                 '@id' => SITE_CANONICAL_ORIGIN . '/#website',
                 'url' => SITE_CANONICAL_ORIGIN . '/',
-                'name' => '2Rdev — ' . $siteConfig['author_short'],
+                'name' => '2Rdev - ' . $siteConfig['author_short'],
                 'description' => $meta['description'],
                 'inLanguage' => $langMeta['html_lang'],
                 'publisher' => ['@id' => SITE_CANONICAL_ORIGIN . '/#organization'],
@@ -89,7 +89,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
             [
                 '@type' => 'ProfessionalService',
                 '@id' => SITE_CANONICAL_ORIGIN . '/#service',
-                'name' => '2Rdev — ' . $siteConfig['author_short'],
+                'name' => '2Rdev - ' . $siteConfig['author_short'],
                 'url' => $canonical,
                 'image' => $ogImage,
                 'telephone' => $siteConfig['whatsapp_schema'],
@@ -128,11 +128,11 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
                 'alumniOf' => [
                     [
                         '@type' => 'CollegeOrUniversity',
-                        'name' => 'Estácio — Análise e Desenvolvimento de Sistemas',
+                        'name' => 'Estácio - Análise e Desenvolvimento de Sistemas',
                     ],
                     [
                         '@type' => 'EducationalOrganization',
-                        'name' => 'Faculdades Integradas Simonsen — Técnico em Informática',
+                        'name' => 'Faculdades Integradas Simonsen - Técnico em Informática',
                     ],
                 ],
                 'knowsLanguage' => ['pt-BR', 'en-US', 'es-ES'],
@@ -184,7 +184,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
             [
                 '@type' => 'ItemList',
                 '@id' => $canonical . '#portfolio',
-                'name' => $t['portfolio']['h2_white'] . ' ' . $t['portfolio']['h2_accent'] . ' — 2Rdev',
+                'name' => $t['portfolio']['h2_white'] . ' ' . $t['portfolio']['h2_accent'] . ' - 2Rdev',
                 'numberOfItems' => count($portfolioItems),
                 'itemListElement' => $portfolioItems,
             ],
@@ -215,7 +215,7 @@ function renderSeoHead(array $siteConfig, array $langMeta, string $lang, array $
 
     <!-- Open Graph / Meta -->
     <meta property="og:type" content="profile">
-    <meta property="og:site_name" content="2Rdev — <?= e($siteConfig['author_short']) ?>">
+    <meta property="og:site_name" content="2Rdev - <?= e($siteConfig['author_short']) ?>">
     <meta property="og:url" content="<?= e($canonical) ?>">
     <meta property="og:title" content="<?= e($meta['og_title']) ?>">
     <meta property="og:description" content="<?= e($meta['og_description']) ?>">

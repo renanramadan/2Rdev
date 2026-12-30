@@ -3,12 +3,12 @@ declare(strict_types=1);
 
 return [
     'meta' => [
-        'title' => 'Renan Ramadan — Dev Full-Stack PHP, MySQL y HTMX | 2Rdev',
+        'title' => 'Renan Ramadan - Dev Full-Stack PHP, MySQL y HTMX | 2Rdev',
         'description' => 'Portafolio de Renan Ramadan (2Rdev): Dev Full-Stack PHP, MySQL, JavaScript y HTMX. Creador de gProd, MinhasMinis y portales con SEO avanzado.',
         'keywords' => 'Renan Ramadan Youssef Torres, Renan Ramadan, 2Rdev, Desarrollador Full-Stack, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, Gemini, GPT, Claude, Inteligencia Artificial, gProd, MinhasMinis, Agência News Virtual, SEO Técnico, ERP, PCP',
-        'og_title' => 'Renan Ramadan — Desarrollador Full-Stack | 2Rdev',
+        'og_title' => 'Renan Ramadan - Desarrollador Full-Stack | 2Rdev',
         'og_description' => 'Soluciones web prácticas e intuitivas desde 2005. CEO & Fundador de gProd, creador de MinhasMinis, Agência News Virtual y una red completa de portales.',
-        'og_image_alt' => 'Logo 2Rdev — Renan Ramadan Desarrollador Full-Stack',
+        'og_image_alt' => 'Logo 2Rdev - Renan Ramadan Desarrollador Full-Stack',
         'schema_job_title' => 'CEO y Fundador en gProd | Desarrollador Web Full-Stack',
         'schema_description' => 'Desarrollador web full-stack desde 2005 en Río de Janeiro, con más de 20 años en procesos ERP/PCP industriales. Especialista en PHP, MySQL, HTMX, Bootstrap, JavaScript y SEO técnico.',
         'service_type' => 'Desarrollo Web Full-Stack, Sistemas MES/ERP SaaS y Portales SEO',
@@ -149,7 +149,7 @@ return [
         'tag' => '[ 04 ] PORTAFOLIO',
         'h2_white' => 'Portafolio de',
         'h2_accent' => 'sitios y sistemas.',
-        'subtitle' => 'Capturas reales de los proyectos que desarrollé — sistemas SaaS, plataformas, webs corporativas y toda la red de portales.',
+        'subtitle' => 'Capturas reales de los proyectos que desarrollé como sistemas SaaS, plataformas, webs corporativas y toda la red de portales.',
         'filters' => [
             'all' => 'Todos',
             'saas' => 'Sistemas y SaaS',
@@ -182,7 +182,6 @@ return [
             'whatsapp' => 'WhatsApp',
             'linkedin' => 'LinkedIn',
             'github' => 'GitHub',
-            'instagram' => 'Instagram',
             'email' => 'Correo',
         ],
     ],

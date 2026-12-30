@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 /**
- * Portfólio completo da 2Rdev — 11 projetos com thumbnails reais (img/portfolio/*.webp).
+ * Portfólio completo da 2Rdev - 11 projetos com thumbnails reais (img/portfolio/*.webp).
  */
 
 return [
@@ -287,7 +287,7 @@ return [
             'es' => 'Portal • Río de Janeiro',
         ],
         'summary' => [
-            'pt' => 'Portal focado no estado do Rio de Janeiro — cotidiano fluminense, turismo, cultura, gastronomia, esportes e negócios — integrado ao motor multi-portal 2Rdev.',
+            'pt' => 'Portal focado no estado do Rio de Janeiro, com cotidiano fluminense, turismo, cultura, gastronomia, esportes e negócios, integrado ao motor multi-portal 2Rdev.',
             'en' => 'Dedicated Rio de Janeiro news portal covering city life, tourism, culture, dining, sports, and business on the 2Rdev multi-portal engine.',
             'es' => 'Portal dedicado a Río de Janeiro con actualidad, turismo, cultura, gastronomía, deportes y negocios sobre el motor multi-portal 2Rdev.',
         ],
@@ -463,8 +463,8 @@ return [
             'es' => 'Tecnología e IA',
         ],
         'summary' => [
-            'pt' => 'Revista digital com cobertura diária de inteligência artificial, startups, hardware, cibersegurança e inovação — projetada para o público tech exigente em velocidade.',
-            'en' => 'Digital magazine covering AI, startups, hardware, cybersecurity, and innovation daily — built for a tech-savvy audience that expects instant loads.',
+            'pt' => 'Revista digital com cobertura diária de inteligência artificial, startups, hardware, cibersegurança e inovação, projetada para o público tech exigente em velocidade.',
+            'en' => 'Digital magazine covering AI, startups, hardware, cybersecurity, and innovation daily, built for a tech-savvy audience that expects instant loads.',
             'es' => 'Revista digital con cobertura diaria de IA, startups, hardware, ciberseguridad e innovación, diseñada para una audiencia tech exigente.',
         ],
         'highlights' => [
