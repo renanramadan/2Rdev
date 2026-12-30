@@ -5,11 +5,11 @@ declare(strict_types=1);
  * Configurações centrais do portfólio 2Rdev.
  */
 
-const SITE_CANONICAL_ORIGIN = 'https://www.2rdev.com.br';
+const SITE_CANONICAL_ORIGIN = 'https://www.2rdev.com';
 const SITE_GA_ID = 'G-3GWC4P004E';
 const SITE_SUPPORTED_LANGS = ['pt', 'en', 'es'];
 const SITE_START_YEAR = 2005;
-const SITE_LAST_MODIFIED = '2026-12-28T00:25:00-03:00';
+const SITE_LAST_MODIFIED = '2026-12-30T03:12:00-03:00';
 
 $siteConfig = [
     'brand' => '2Rdev',

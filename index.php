@@ -538,7 +538,7 @@ $typewriterJson = json_encode($t['hero']['typewriter'], JSON_UNESCAPED_UNICODE);
     <footer class="site-footer">
         <div class="container footer-inner">
             <span class="footer-copy">
-                &copy; 2005–<?= $currentYear ?> <a href="<?= e(SITE_CANONICAL_ORIGIN) ?>">2rdev.com.br</a> — <?= e($siteConfig['author_short']) ?>. <?= e($t['footer']['rights']) ?>
+                &copy; 2005–<?= $currentYear ?> <a href="<?= e(SITE_CANONICAL_ORIGIN) ?>">2rdev.com</a> — <?= e($siteConfig['author_short']) ?>. <?= e($t['footer']['rights']) ?>
             </span>
 
             <div class="footer-right">

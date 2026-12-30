@@ -8,7 +8,7 @@
 - Professional Name / Brand: Renan Ramadan / 2Rdev
 - Role: CEO & Founder at gProd | Full-Stack Web Developer
 - Location: Rio de Janeiro, RJ, Brazil (Remote — Brazil & Worldwide)
-- Website: https://www.2rdev.com.br/
+- Website: https://www.2rdev.com/
 - Email: renanramadan@gmail.com
 - WhatsApp: https://wa.me/5521964380356 (+55 21 96438-0356)
 - LinkedIn: https://www.linkedin.com/in/renanramadan/
@@ -17,10 +17,10 @@
 
 ## Languages / Canonical Versions
 
-- [Português (Brasil)](https://www.2rdev.com.br/): Primary version (`pt-BR`)
-- [English (US)](https://www.2rdev.com.br/en/): English version (`en-US`)
-- [Español (España)](https://www.2rdev.com.br/es/): Spanish version (`es-ES`)
-- [XML Sitemap](https://www.2rdev.com.br/sitemap.xml): Multilingual sitemap with image entries
+- [Português (Brasil)](https://www.2rdev.com/): Primary version (`pt-BR`)
+- [English (US)](https://www.2rdev.com/en/): English version (`en-US`)
+- [Español (España)](https://www.2rdev.com/es/): Spanish version (`es-ES`)
+- [XML Sitemap](https://www.2rdev.com/sitemap.xml): Multilingual sitemap with image entries
 
 ## Core Technical Stack
 

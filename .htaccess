@@ -7,11 +7,15 @@ AddDefaultCharset UTF-8
     # Bloqueia acesso direto a arquivos internos da aplicação
     RewriteRule ^(config|data|includes|lang)(/|$) - [F,L,NC]
 
-    # Descomente em produção para forçar HTTPS + www
-    # RewriteCond %{HTTP_HOST} ^2rdev\.com\.br$ [NC]
-    # RewriteRule ^(.*)$ https://www.2rdev.com.br/$1 [R=301,L]
-    # RewriteCond %{HTTPS} !=on
-    # RewriteRule ^(.*)$ https://www.2rdev.com.br/$1 [R=301,L]
+    # Consolida 2rdev.com, 2rdev.com.br e www.2rdev.com.br -> https://www.2rdev.com (ignora localhost)
+    RewriteCond %{HTTP_HOST} ^(2rdev\.com|(www\.)?2rdev\.com\.br)$ [NC]
+    RewriteRule ^(.*)$ https://www.2rdev.com/$1 [R=301,L]
+
+    # Força HTTPS em www.2rdev.com (compatível com proxy reverso / Cloudflare)
+    RewriteCond %{HTTP_HOST} ^www\.2rdev\.com$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^(.*)$ https://www.2rdev.com/$1 [R=301,L]
 
     # Redireciona /pt/ para / (evita URL duplicada) e mantém rotas limpas /en/ e /es/
     RewriteCond %{REQUEST_URI} ^(.*)/pt/?$ [NC]
