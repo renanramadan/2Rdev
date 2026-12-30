@@ -5,7 +5,7 @@ return [
     'meta' => [
         'title' => 'Renan Ramadan — Dev Full-Stack PHP, MySQL y HTMX | 2Rdev',
         'description' => 'Portafolio de Renan Ramadan (2Rdev): Dev Full-Stack PHP, MySQL, JavaScript y HTMX. Creador de gProd, MinhasMinis y portales con SEO avanzado.',
-        'keywords' => 'Renan Ramadan Youssef Torres, Renan Ramadan, 2Rdev, Desarrollador Full-Stack, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, gProd, MinhasMinis, Agência News Virtual, SEO Técnico, ERP, PCP',
+        'keywords' => 'Renan Ramadan Youssef Torres, Renan Ramadan, 2Rdev, Desarrollador Full-Stack, PHP, MySQL, HTMX, Bootstrap, JavaScript, CSS, HTML5, Gemini, GPT, Claude, Inteligencia Artificial, gProd, MinhasMinis, Agência News Virtual, SEO Técnico, ERP, PCP',
         'og_title' => 'Renan Ramadan — Desarrollador Full-Stack | 2Rdev',
         'og_description' => 'Soluciones web prácticas e intuitivas desde 2005. CEO & Fundador de gProd, creador de MinhasMinis, Agência News Virtual y una red completa de portales.',
         'og_image_alt' => 'Logo 2Rdev — Renan Ramadan Desarrollador Full-Stack',
@@ -57,7 +57,7 @@ return [
         'h2_accent' => 'sobre mí.',
         'lead' => 'Soy <strong class="hl">Renan Ramadan</strong>, Desarrollador Web Full-Stack enfocado en <strong class="hl">PHP, MySQL, JavaScript, HTMX y Bootstrap</strong>, uniendo ingeniería de software y visión real de negocio.',
         'p1' => 'Empecé a programar en <strong class="hl">2005</strong> con Pascal y Delphi y acumulé más de 20 años de experiencia como Analista de Sistemas/Procesos (ERP/PCP) en industrias de alto nivel en Río de Janeiro.',
-        'p2' => 'Graduado en <strong class="hl">Análisis y Desarrollo de Sistemas (Estácio)</strong> y Técnico en Informática, hoy lidero <strong class="hl">gProd</strong> (SaaS MES/ERP vertical) y desarrollo plataformas y redes de portales en <strong class="hl">2Rdev</strong>.',
+        'p2' => 'Graduado en <strong class="hl">Análisis y Desarrollo de Sistemas (Estácio)</strong> y Técnico en Informática, hoy lidero <strong class="hl">gProd</strong> (SaaS MES/ERP vertical) y desarrollo plataformas y portales en <strong class="hl">2Rdev</strong>, combinando esa base sólida con el uso estratégico de IAs como <strong class="hl">Gemini, GPT y Claude</strong> para acelerar entregas e integrar inteligencia en los proyectos.',
         'stat_big_num' => '21+',
         'stat_big_text' => 'años de tecnología, procesos y web',
         'card_mode_label' => 'MODALIDAD',
@@ -65,7 +65,7 @@ return [
         'card_base_label' => 'UBICACIÓN',
         'card_base_val' => 'Río de Janeiro, BR',
         'card_focus_label' => 'ENFOQUE PRINCIPAL',
-        'card_focus_val' => 'Sistemas PHP/MySQL, SaaS MES/ERP, portales multi-sitio y SEO técnico',
+        'card_focus_val' => 'Sistemas PHP/MySQL, SaaS MES/ERP, portales multi-sitio, SEO técnico e IA (Gemini, GPT, Claude)',
     ],
     'stack' => [
         'tag' => '[ 02 ] STACK',

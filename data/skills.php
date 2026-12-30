@@ -19,9 +19,9 @@ return [
     ['id' => 'github', 'name' => 'GitHub', 'icon' => 'github'],
     ['id' => 'vscode', 'name' => 'VS Code', 'icon' => 'vscode'],
     ['id' => 'linux', 'name' => 'Linux / LAMP', 'icon' => 'linux'],
-    ['id' => 'apache', 'name' => 'Apache', 'icon' => 'apache'],
     ['id' => 'seo', 'name' => 'SEO Técnico', 'icon' => 'seo'],
-    ['id' => 'tinymce', 'name' => 'TinyMCE', 'icon' => 'tinymce'],
-    ['id' => 'swiper', 'name' => 'Swiper.js', 'icon' => 'swiper'],
+    ['id' => 'gemini', 'name' => 'Gemini', 'icon' => 'gemini'],
+    ['id' => 'gpt', 'name' => 'OpenAI / GPT', 'icon' => 'gpt'],
+    ['id' => 'claude', 'name' => 'Claude', 'icon' => 'claude'],
     ['id' => 'erp', 'name' => 'ERP / PCP', 'icon' => 'erp'],
 ];
